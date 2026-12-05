@@ -1,4 +1,17 @@
 {% assign item = include.item %}
+{% assign primary_link = item.links.Link | default: item.links.link %}
+{% if primary_link == nil and item.links.size > 0 %}
+    {% assign first_link = item.links | first %}
+    {% assign primary_link = first_link[1] %}
+{% endif %}
+{% assign primary_url = primary_link.url | default: primary_link %}
+{% capture title_content %}
+    {% if primary_url %}
+        <a class="title-link" href="{{ primary_url }}" target="{{ primary_link.target | default: '_blank' }}" rel="noopener noreferrer">{{ item.title }}</a>
+    {% else %}
+        {{ item.title }}
+    {% endif %}
+{% endcapture %}
 <div class="d-none d-md-block">
     <div class="row no-gutters {% unless include.hide_bottom_border %}border-bottom{% endunless %} border-gray">
         <div class="col-md-3 col-xl-2 mb-md-0 p-md-3">
@@ -9,7 +22,7 @@
             {%- endif -%}
         </div>
         <div class="col-md-9 col-xl-10 p-3 pl-md-0">
-            <h5 class="mt-0 mb-1 font-weight-normal">{{ item.title }}</h5>
+            <h5 class="mt-0 mb-1 font-weight-normal">{{ title_content }}</h5>
             {% if item.authors and item.authors.size > 0 %}<p class="mt-0 mb-0 small">{% include widgets/author_list.html authors=item.authors %}</p>{% endif %}
             <p class="mt-0 mb-0 small"><i>{{ item.pub }}</i> {{ item.year }}</p>
             
@@ -31,7 +44,7 @@
         <div class="d-flex align-items-start flex-column py-3 px-4">
             <div class="mb-auto"></div>
             <div>
-                <h5 class="mt-0 mb-1 font-weight-normal">{{ item.title }}</h5>
+                <h5 class="mt-0 mb-1 font-weight-normal">{{ title_content }}</h5>
                 {% if item.authors and item.authors.size > 0 %}<p class="mt-0 mb-0 small">{% include widgets/author_list.html authors=item.authors %}</p>{% endif %}
                 <p class="mt-0 mb-0 small"><i>{{ item.pub }}</i> {{ item.year }}</p>
                 
