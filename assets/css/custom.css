@@ -4,12 +4,18 @@
 }
 
 /* Publication type icons retain their own colors inside title links. */
-[data-publication-type="published"] h5 .fa-newspaper {
+[data-publication-type="published"] h5 .fa-newspaper,
+.publication-legend .fa-newspaper {
   color: #022b6d;
 }
 
-[data-publication-type="preprint"] h5 .fa-file-lines {
+[data-publication-type="preprint"] h5 .fa-file-lines,
+.publication-legend .fa-file-lines {
   color: #829bb6;
+}
+
+.publication-legend {
+  color: #666;
 }
 
 
