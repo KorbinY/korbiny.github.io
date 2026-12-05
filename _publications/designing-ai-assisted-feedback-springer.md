@@ -17,7 +17,7 @@ authors:
   - Yasemin Copur-Gencturk
   - Jiliang Tang
 link_color: "#2E7D32"
-type: paper
+type: preprint
 cover: /assets/images/covers/ai-assisted-feedback-system.jpg
 selected: false
 ---
