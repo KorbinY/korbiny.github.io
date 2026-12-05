@@ -1,5 +1,5 @@
 ---
-title: "Designing an AI-Assisted Feedback System Adaptive to Faculty Style: A Design-Based Research Approach"
+title: "Designing an AI-Assisted Feedback System Adaptive to Faculty Style"
 date: 2027-04-14
 pub:
   - entity: "2027 AERA Annual Meeting"

@@ -1,5 +1,5 @@
 ---
-title: "Designing an AI-Assisted Feedback System Customizable to Faculty Style: A Design-Based Research Approach"
+title: "Designing an AI-Assisted Feedback System Customizable to Faculty Style"
 date: 2027-01-01
 pub:
   - entity: "AI in Mathematics Education: Research and Practice"
