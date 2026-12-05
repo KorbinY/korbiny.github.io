@@ -3,6 +3,15 @@
   font-weight: bold;
 }
 
+/* Publication type icons retain their own colors inside title links. */
+[data-publication-type="published"] h5 .fa-newspaper {
+  color: #022b6d;
+}
+
+[data-publication-type="preprint"] h5 .fa-file-lines {
+  color: #829bb6;
+}
+
 
 .cv-text::after {
   content: ">";
