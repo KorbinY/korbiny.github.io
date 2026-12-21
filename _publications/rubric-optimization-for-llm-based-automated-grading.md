@@ -11,6 +11,8 @@ authors:
   - Yucheng Chu
   - Yue Xing
   - Hui Liu
+links:
+  Paper: https://dse.cse.msu.edu/publications.html
 type: paper
 cover: /assets/images/covers/rubric-optimization-for-llm-based-automated-grading.jpg
 selected: false
