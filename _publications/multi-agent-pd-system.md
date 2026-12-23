@@ -6,13 +6,14 @@ pub:
     link: https://www.aied-conference.org/2026
 year: 2026
 authors:
-  - Kaiqi Yang*
-  - Hang Li*
+  - Hang Li
+  - Kaiqi Yang
   - Yucheng Chu
   - Ahreum Han
   - Yasemin Copur-Gencturk
   - Hui Liu
 links:
+  Paper: https://link.springer.com/chapter/10.1007/978-3-032-29744-0_20
   Preprint: https://arxiv.org/abs/2507.05292
 type: paper
 cover: /assets/images/covers/multi-agent-pd-system.jpg
