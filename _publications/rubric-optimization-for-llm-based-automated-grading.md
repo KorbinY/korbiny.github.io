@@ -12,7 +12,7 @@ authors:
   - Yue Xing
   - Hui Liu
 links:
-  Paper: https://dse.cse.msu.edu/publications.html
+  Paper: https://arxiv.org/abs/2612.29950
 type: paper
 cover: /assets/images/covers/rubric-optimization-for-llm-based-automated-grading.jpg
 selected: false
