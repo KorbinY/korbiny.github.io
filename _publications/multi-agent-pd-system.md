@@ -10,6 +10,7 @@ authors:
   - Kaiqi Yang
   - Yucheng Chu
   - Ahreum Han
+  - Rui Meng
   - Yasemin Copur-Gencturk
   - Hui Liu
 links:
